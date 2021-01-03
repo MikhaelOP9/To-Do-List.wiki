@@ -1,4 +1,4 @@
-## Google Chrome - LightHouse
+## Google Chrome - LightHouse score Comparison
 
 ### TodoListMe / Today's Tasks :
 * Performance : 44/100
