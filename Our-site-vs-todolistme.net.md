@@ -55,6 +55,11 @@ This is a very good result which is mainly explained because our code is fully o
 
 In addition, the application uses the best practices of CSS HTML as well as JavaScript, such as the use of browser caches, minify JavaScript, minimize request size, or the optimization of the order of styles and scripts.
 
+
+### Conclusion of performance
+
+To conclude we see that our site is more efficient because good practices are used. However, these results can also be explained because Today's Tasks use JQuery and have many additional features as well as advertising.
+
 ## Accessibility
 ## Best practice
 ## SEO
