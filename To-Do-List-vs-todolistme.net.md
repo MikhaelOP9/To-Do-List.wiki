@@ -96,8 +96,8 @@ Our site returns a very good accessibility score. We can still improve it by add
 * The page contains a heading, skip link, or landmark region.
 * Document has a <title> element.
 * Links have a discernible name.
-* Lists contain only <li> elements and script supporting elements (<script> and ).
-* List items (<li>) are contained within <ul> or <ol> parent elements.
+* Lists contain only li elements and script supporting elements (script and ).
+* List items (li) are contained within ul or ol parent elements.
 * No element has a [tabindex] value greater than 0.
 
 Today's Tasks have some problem with his accessibility. Mainly the problem of duplicate id but also the <html> without lang attribute. We further see the foreground colors without sufficient contrast, no alt attributes on image elements dans frame without title. We see again the form elements without labels as in on our site.
