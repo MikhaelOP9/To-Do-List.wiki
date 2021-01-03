@@ -64,11 +64,11 @@ To conclude we see that our site is more efficient because good practices are us
 
 ### To-Do-List / after modification :
 
-🚨 points not validated :
+**🚨 points not validated :**
 
 * Form elements do not have associated labels.
 
-✅ validated points :
+**✅ validated points :**
 
 * The page contains a heading, skip link, or landmark region.
 * Background and foreground colors have a sufficient contrast ratio.
@@ -82,7 +82,7 @@ Our site returns a very good accessibility score. We can still improve it by add
 
 ### TodoListMe / Today's Tasks :
 
-🚨 points not validated :
+**🚨 points not validated :**
 
 * Background and foreground colors do not have a sufficient contrast ratio.
 * [id] attributes on the page are not unique.
@@ -91,7 +91,7 @@ Our site returns a very good accessibility score. We can still improve it by add
 * Form elements do not have associated labels.
 * <html> element does not have a [lang] attribute.
 
-✅ validated points :
+**✅ validated points :**
 
 * The page contains a heading, skip link, or landmark region.
 * Document has a <title> element.
@@ -107,11 +107,11 @@ Today's Tasks have some problem with his accessibility. Mainly the problem of du
 
 Our Site
 
-🚨 points not validated :
+**🚨 points not validated :**
 
 * Does not use HTTP/2 for all of its resources.
 
-✅ validated points :
+**✅ validated points :**
 
 * Avoids Application Cache.
 * Uses HTTPS.
@@ -130,14 +130,14 @@ Our Site
 Our good practices are widely applied. However, we see only one point can still be improved. Using HTTP/2 for all resources this does not come from the code but from the server configured.
 Today's Tasks
 
-🚨 points not validated :
+**🚨 points not validated :**
 
 * Does not use HTTPS.
 * Does not use HTTP/2 for all of its resources.
 * Includes front-end JavaScript libraries with known security vulnerabilities
 * Browser errors were logged to the console.
 
-✅ validated points :
+**✅ validated points :**
 
 * Avoids Application Cache.
 * Uses passive listeners to improve scrolling performance.
@@ -165,12 +165,12 @@ Overall on the point of good practices our two sites are almost at the same leve
 
 Our Site
 
-🚨 points not validated :
+**🚨 points not validated :**
 
 * Robots.txt is not valid.
 * Document doesn't use legible font sizes.
 
-✅ validated points :
+**✅ validated points :**
 
 * Has a <meta name="viewport"> tag with width or initial-scale.
 * Document has a <title> element.
@@ -185,14 +185,14 @@ Our Site
 In its entirety our application respects almost all good SEO practices. The only 2 problems are the not valid robots.txt files and the font size which is considered unreadable on mobile versions mainly.
 Today's Tasks
 
-🚨 points not validated :
+**🚨 points not validated :**
 
 * Does not have a <meta name="viewport"> tag with width or initial-scale.
 * Document doesn't use legible font sizes.
 * Tap targets are not sized appropriately.
 * Image elements do not have [alt] attributes.
 
-✅ validated points :
+**✅ validated points :**
 
 * Document has a <title> element.
 * Document has a meta description.
