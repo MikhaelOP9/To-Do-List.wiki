@@ -20,3 +20,8 @@
 
 ### LightHouse Tests Conclusion
 All the results indicate that our site is more efficient and better optimized than its competitor. However, we must not forget that the competing site has a lot of functionality that we our project does not have. 
+
+## Performance
+## Accessibility
+## Best practice
+## SEO
