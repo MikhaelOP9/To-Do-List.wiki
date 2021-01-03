@@ -187,20 +187,20 @@ Today's Tasks
 
 🚨 points not validated :
 
-    Does not have a <meta name="viewport"> tag with width or initial-scale.
-    Document doesn't use legible font sizes.
-    Tap targets are not sized appropriately.
-    Image elements do not have [alt] attributes.
+* Does not have a <meta name="viewport"> tag with width or initial-scale.
+* Document doesn't use legible font sizes.
+* Tap targets are not sized appropriately.
+* Image elements do not have [alt] attributes.
 
 ✅ validated points :
 
-    Document has a <title> element.
-    Document has a meta description.
-    Page has successful HTTP status code.
-    Links have descriptive text.
-    Page isn’t blocked from indexing.
-    Document has a valid hreflang.
-    Document avoids plugins.
+* Document has a <title> element.
+* Document has a meta description.
+* Page has successful HTTP status code.
+* Links have descriptive text.
+* Page isn’t blocked from indexing.
+* Document has a valid hreflang.
+* Document avoids plugins.
 
 Today's Tasks has some SEO problems. First the meta tag viewport is not filled in, then it encounters the same police problem as our site. Finally, the size of their tap targets and the alternative text missing from their images makes the site more difficult for robots to reference.
 Conclusion of SEO
@@ -212,25 +212,25 @@ As we can see once again, our site is more complete in terms of SEO and we have 
 
 Our Site
 
-    Add tasks.
-    Remove tasks.
-    Sort by active / completed tasks.
-    Clear completed tasks.
+* Add tasks.
+* Remove tasks.
+* Sort by active / completed tasks.
+* Clear completed tasks.
 
 We have a fairly limited range of features which allow a simple and fluid use of our application.
 Today's Tasks
 
-    Add tasks.
-    Remove tasks.
-    Sort by active / completed tasks.
-    Clear completed tasks.
-    Printing option.
-    Account registration for save list on server.
-    Possibility of multiple lists.
-    Categorize the lists.
-    Multiple sort options.
-    Possibility to schedule a task over time.
-    Rollback.
+* Add tasks.
+* Remove tasks.
+* Sort by active / completed tasks.
+* Clear completed tasks.
+* Printing option.
+* Account registration for save list on server.
+* Possibility of multiple lists.
+* Categorize the lists.
+* Multiple sort options.
+* Possibility to schedule a task over time.
+* Rollback.
 
 Today's Tasks has many features, which can make it more complex to use a simple to do tasks application. However, this also allows more possibilities for the user.
 Conclusion of features
