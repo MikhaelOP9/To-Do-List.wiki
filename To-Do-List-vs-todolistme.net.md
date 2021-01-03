@@ -108,7 +108,7 @@ Today's Tasks have some problem with his accessibility. Mainly the problem of du
 ## Best practice
 
 
-Our Site
+### To-Do-List / after modification :
 
 **🚨 points not validated :**
 
@@ -166,7 +166,7 @@ Overall on the point of good practices our two sites are almost at the same leve
 
 ## SEO
 
-Our Site
+### To-Do-List / after modification :
 
 **🚨 points not validated :**
 
@@ -213,7 +213,7 @@ As we can see once again, our site is more complete in terms of SEO and we have 
 
 ## Features
 
-Our Site
+### To-Do-List / after modification :
 
 * Add tasks.
 * Remove tasks.
