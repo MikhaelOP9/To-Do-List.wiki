@@ -115,10 +115,6 @@ Today's Tasks have some problem with his accessibility. Mainly the problem of du
 
 ### To-Do-List / after modification :
 
-**🚨 points not validated :**
-
-* Does not use HTTP/2 for all of its resources.
-
 **✅ validated points :**
 
 * Uses HTTPS
@@ -175,8 +171,6 @@ Overall on the point of good practices our two sites are almost at the same leve
 ## SEO
 
 ### To-Do-List / after modification :
-
-**🚨 points not validated :**
 
 **✅ validated points :**
 
