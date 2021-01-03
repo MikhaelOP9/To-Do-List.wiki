@@ -103,4 +103,136 @@ Our site returns a very good accessibility score. We can still improve it by add
 Today's Tasks have some problem with his accessibility. Mainly the problem of duplicate id but also the <html> without lang attribute. We further see the foreground colors without sufficient contrast, no alt attributes on image elements dans frame without title. We see again the form elements without labels as in on our site.
 
 ## Best practice
+
+
+Our Site
+
+🚨 points not validated :
+
+* Does not use HTTP/2 for all of its resources.
+
+✅ validated points :
+
+* Avoids Application Cache.
+* Uses HTTPS.
+* Uses passive listeners to improve scrolling performance.
+* Avoids document.write().
+* Links to cross-origin destinations are safe.
+* Avoids requesting the geolocation permission on page load.
+* Page has the HTML doctype.
+* Avoids front-end JavaScript libraries with known security vulnerabilities.
+* Detected JavaScript libraries.
+* Avoids requesting the notification permission on page load.
+* Avoids deprecated APIs.
+* Allows users to paste into password fields.
+* Displays images with correct aspect ratio.
+
+Our good practices are widely applied. However, we see only one point can still be improved. Using HTTP/2 for all resources this does not come from the code but from the server configured.
+Today's Tasks
+
+🚨 points not validated :
+
+* Does not use HTTPS.
+* Does not use HTTP/2 for all of its resources.
+* Includes front-end JavaScript libraries with known security vulnerabilities
+* Browser errors were logged to the console.
+
+✅ validated points :
+
+* Avoids Application Cache.
+* Uses passive listeners to improve scrolling performance.
+* Avoids document.write().
+* Links to cross-origin destinations are safe.
+* Avoids requesting the geolocation permission on page load.
+* Page has the HTML doctype.
+* Detected JavaScript libraries.
+* Avoids requesting the notification permission on page load.
+* Avoids deprecated APIs.
+* Allows users to paste into password fields.
+* Displays images with correct aspect ratio.
+
+Like our site, Today's Tasks has good practices overall. However, there are also some problems:
+
+* Using HTTPS/HTTP/2 for all resources this does not come from the code but from the server configured.
+* The front-end JavaScript libraries vulnerabilities it's because JQuery is not up to date.
+* They have a lot of console errors due for the most part to external API's.
+
+Conclusion of best practices
+
+Overall on the point of good practices our two sites are almost at the same level. It would still be necessary to review the error we encounter in order to correct them.
+
 ## SEO
+
+Our Site
+
+🚨 points not validated :
+
+* Robots.txt is not valid.
+* Document doesn't use legible font sizes.
+
+✅ validated points :
+
+* Has a <meta name="viewport"> tag with width or initial-scale.
+* Document has a <title> element.
+* Document has a meta description.
+* Page has successful HTTP status code.
+* Links have descriptive text.
+* Page isn’t blocked from indexing.
+* Document has a valid hreflang.
+* Document avoids plugins.
+* Tap targets are sized appropriately.
+
+In its entirety our application respects almost all good SEO practices. The only 2 problems are the not valid robots.txt files and the font size which is considered unreadable on mobile versions mainly.
+Today's Tasks
+
+🚨 points not validated :
+
+    Does not have a <meta name="viewport"> tag with width or initial-scale.
+    Document doesn't use legible font sizes.
+    Tap targets are not sized appropriately.
+    Image elements do not have [alt] attributes.
+
+✅ validated points :
+
+    Document has a <title> element.
+    Document has a meta description.
+    Page has successful HTTP status code.
+    Links have descriptive text.
+    Page isn’t blocked from indexing.
+    Document has a valid hreflang.
+    Document avoids plugins.
+
+Today's Tasks has some SEO problems. First the meta tag viewport is not filled in, then it encounters the same police problem as our site. Finally, the size of their tap targets and the alternative text missing from their images makes the site more difficult for robots to reference.
+Conclusion of SEO
+
+As we can see once again, our site is more complete in terms of SEO and we have only a slight problem to resolve unlike our competitor.
+
+
+## Features
+
+Our Site
+
+    Add tasks.
+    Remove tasks.
+    Sort by active / completed tasks.
+    Clear completed tasks.
+
+We have a fairly limited range of features which allow a simple and fluid use of our application.
+Today's Tasks
+
+    Add tasks.
+    Remove tasks.
+    Sort by active / completed tasks.
+    Clear completed tasks.
+    Printing option.
+    Account registration for save list on server.
+    Possibility of multiple lists.
+    Categorize the lists.
+    Multiple sort options.
+    Possibility to schedule a task over time.
+    Rollback.
+
+Today's Tasks has many features, which can make it more complex to use a simple to do tasks application. However, this also allows more possibilities for the user.
+Conclusion of features
+
+Our application is simple and easy to use, however it would be possible to add some interesting features that offers Today's Tasks. The possible functions are simple to add for our application are defined and detailed in the wiki page Possible Features
