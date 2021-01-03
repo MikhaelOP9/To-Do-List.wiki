@@ -66,16 +66,16 @@ To conclude we see that our site is more efficient because good practices are us
 
 🚨 points not validated :
 
-    Form elements do not have associated labels.
+*     Form elements do not have associated labels.
 
 ✅ validated points :
 
-    The page contains a heading, skip link, or landmark region.
-    Background and foreground colors have a sufficient contrast ratio.
-    Document has a <title> element.
-    <html> element has a [lang] attribute.
-    <html> element has a valid value for its [lang] attribute.
-    [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
+*     The page contains a heading, skip link, or landmark region.
+*     Background and foreground colors have a sufficient contrast ratio.
+*     Document has a <title> element.
+*     <html> element has a [lang] attribute.
+*     <html> element has a valid value for its [lang] attribute.
+*     [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
 
 Our site returns a very good accessibility score. We can still improve it by adding labels to our inputs.
 
@@ -84,21 +84,21 @@ Our site returns a very good accessibility score. We can still improve it by add
 
 🚨 points not validated :
 
-    Background and foreground colors do not have a sufficient contrast ratio.
-    [id] attributes on the page are not unique.
-    <frame> or <iframe> elements do not have a title.
-    Image elements do not have [alt] attributes.
-    Form elements do not have associated labels.
-    <html> element does not have a [lang] attribute.
+*     Background and foreground colors do not have a sufficient contrast ratio.
+*     [id] attributes on the page are not unique.
+*     <frame> or <iframe> elements do not have a title.
+*     Image elements do not have [alt] attributes.
+*     Form elements do not have associated labels.
+*     <html> element does not have a [lang] attribute.
 
 ✅ validated points :
 
-    The page contains a heading, skip link, or landmark region.
-    Document has a <title> element.
-    Links have a discernible name.
-    Lists contain only <li> elements and script supporting elements (<script> and ).
-    List items (<li>) are contained within <ul> or <ol> parent elements.
-    No element has a [tabindex] value greater than 0.
+*     The page contains a heading, skip link, or landmark region.
+*     Document has a <title> element.
+*     Links have a discernible name.
+*     Lists contain only <li> elements and script supporting elements (<script> and ).
+*     List items (<li>) are contained within <ul> or <ol> parent elements.
+*     No element has a [tabindex] value greater than 0.
 
 Today's Tasks have some problem with his accessibility. Mainly the problem of duplicate id but also the <html> without lang attribute. We further see the foreground colors without sufficient contrast, no alt attributes on image elements dans frame without title. We see again the form elements without labels as in on our site.
 
