@@ -135,7 +135,8 @@ Today's Tasks have some problem with his accessibility. Mainly the problem of du
 * Page has valid source maps
 
 Our good practices are widely applied. However, we see only one point can still be improved. Using HTTP/2 for all resources this does not come from the code but from the server configured.
-Today's Tasks
+
+### TodoListMe / Today's Tasks :
 
 **🚨 points not validated :**
 
@@ -187,7 +188,8 @@ Overall on the point of good practices our two sites are almost at the same leve
 * Tap targets are sized appropriately 
 
 In its entirety our application respects almost all good SEO practices. The only 2 problems are the not valid robots.txt files and the font size which is considered unreadable on mobile versions mainly.
-Today's Tasks
+
+### TodoListMe / Today's Tasks :
 
 **🚨 points not validated :**
 
