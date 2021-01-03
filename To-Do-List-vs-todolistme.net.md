@@ -69,15 +69,20 @@ To conclude we see that our site is more efficient because good practices are us
 
 **🚨 points not validated :**
 
-* Form elements do not have associated labels.
+* Background and foreground colors do not have a sufficient contrast ratio.
 
 **✅ validated points :**
 
-* The page contains a heading, skip link, or landmark region.
-* Background and foreground colors have a sufficient contrast ratio.
-* Document has a <title> element.
-* <html> element has a [lang] attribute.
-* <html> element has a valid value for its [lang] attribute.
+* The page contains a heading, skip link, or landmark region
+* Document has a <title> element
+* ARIA IDs are unique
+* Heading elements appear in a sequentially-descending order
+* <html> element has a [lang] attribute
+* <html> element has a valid value for its [lang] attribute
+* Form elements have associated labels
+* Links have a discernible name
+* Lists contain only <li> elements and script supporting elements (<script> and <template>).
+* List items (<li>) are contained within <ul> or <ol> parent elements
 * [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
 
 Our site returns a very good accessibility score. We can still improve it by adding labels to our inputs.
