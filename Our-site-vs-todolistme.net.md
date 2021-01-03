@@ -17,3 +17,6 @@
 * Accessibility : 96/100
 * Best Practice : 100/100
 * SEO : 100/100
+
+### LightHouse Tests Conclusion
+All the results indicate that our site is more efficient and better optimized than its competitor. However, we must not forget that the competing site has a lot of functionality that we our project does not have. This is why it is important to detail these results.
