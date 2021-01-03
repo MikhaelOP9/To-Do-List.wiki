@@ -1,5 +1,12 @@
 ## Google Chrome - LightHouse score Comparison
 
+|  | To-Do-List | ToddoListMe |
+| ------------- | ------------- | ------------- |
+| Performance  | 99%  | 44%  |
+| Accessibility  | 96%  | 70%  |
+| Best Practice  | 100%  | 64%  |
+| SEO  | 100%  | 58%  |
+
 ### TodoListMe / Today's Tasks :
 * Performance : 44/100
 * Accessibility : 70/100
