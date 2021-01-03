@@ -225,7 +225,7 @@ As we can see once again, our site is more complete in terms of SEO and we have 
 
 We have a fairly limited range of features which allow a simple and fluid use of our application.
 
-### Today's Tasks
+### TodoListMe / Today's Tasks :
 
 * Add tasks.
 * Remove tasks.
