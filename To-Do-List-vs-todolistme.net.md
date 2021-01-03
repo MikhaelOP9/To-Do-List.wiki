@@ -82,7 +82,7 @@ To conclude we see that our site is more efficient because good practices are us
 * Form elements have associated labels
 * Links have a discernible name
 * Lists contain only <li> elements and script supporting elements (<script> and <template>).
-* List items (<li>) are contained within <ul> or <ol> parent elements
+* List items (li) are contained within ul or ol parent elements
 * [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
 
 Our site returns a very good accessibility score. We can still improve it by adding labels to our inputs.
@@ -121,19 +121,22 @@ Today's Tasks have some problem with his accessibility. Mainly the problem of du
 
 **✅ validated points :**
 
-* Avoids Application Cache.
-* Uses HTTPS.
-* Uses passive listeners to improve scrolling performance.
-* Avoids document.write().
-* Links to cross-origin destinations are safe.
-* Avoids requesting the geolocation permission on page load.
-* Page has the HTML doctype.
-* Avoids front-end JavaScript libraries with known security vulnerabilities.
-* Detected JavaScript libraries.
-* Avoids requesting the notification permission on page load.
-* Avoids deprecated APIs.
-* Allows users to paste into password fields.
-* Displays images with correct aspect ratio.
+* Uses HTTPS
+* Links to cross-origin destinations are safe
+* Avoids requesting the geolocation permission on page load
+* Avoids requesting the notification permission on page load
+* Avoids front-end JavaScript libraries with known security vulnerabilities
+* Allows users to paste into password fields
+* Displays images with correct aspect ratio
+* Serves images with appropriate resolution
+* Page has the HTML doctype
+* Properly defines charset
+* Avoids unload event listeners
+* Avoids Application Cache
+* Detected JavaScript libraries
+* Avoids deprecated APIs
+* No browser errors logged to the console
+* Page has valid source maps
 
 Our good practices are widely applied. However, we see only one point can still be improved. Using HTTP/2 for all resources this does not come from the code but from the server configured.
 Today's Tasks
@@ -175,20 +178,19 @@ Overall on the point of good practices our two sites are almost at the same leve
 
 **🚨 points not validated :**
 
-* Robots.txt is not valid.
-* Document doesn't use legible font sizes.
-
 **✅ validated points :**
 
-* Has a <meta name="viewport"> tag with width or initial-scale.
-* Document has a <title> element.
-* Document has a meta description.
-* Page has successful HTTP status code.
-* Links have descriptive text.
-* Page isn’t blocked from indexing.
-* Document has a valid hreflang.
-* Document avoids plugins.
-* Tap targets are sized appropriately.
+* Has a <meta name="viewport"> tag with width or initial-scale
+* Document has a <title> element
+* Document has a meta description
+* Page has successful HTTP status code
+* Links have descriptive text
+* Links are crawlable
+* Page isn’t blocked from indexing
+* Document has a valid hreflang
+* Document uses legible font sizes 100% legible text
+* Document avoids plugins
+* Tap targets are sized appropriately 
 
 In its entirety our application respects almost all good SEO practices. The only 2 problems are the not valid robots.txt files and the font size which is considered unreadable on mobile versions mainly.
 Today's Tasks
