@@ -24,13 +24,14 @@ All the results indicate that our site is more efficient and better optimized th
 ## Performance
 
 ### TodoListMe / Today's Tasks :
-
-* First Contentful Paint 2.5 s
-* Speed Index 5.1 s
-* Largest Contentful Paint 9.8 s
-* Time to Interactive 11.0 s
-* Total Blocking Time 620 ms
-* Cumulative Layout Shift 0.086
+| TodoListMe | Duration |
+| ------------- | ------------- | 
+| First Contentful Paint | 2.5 s |
+| Speed Index | 5.1 s |
+| Largest Contentful Paint | 9.8 s |
+| Time to Interactive | 11.0 s |
+| Total Blocking Time | 620 ms |
+| Cumulative Layout Shift | 0.086 |
 
 Following these results the first text or image is painted after 1.4s and the primary content of the page is visible after 2.5s, it's a good score.
 
