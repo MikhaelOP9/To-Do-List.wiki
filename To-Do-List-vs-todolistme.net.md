@@ -43,12 +43,14 @@ However, these results are mainly explained by the use of JQuery (which lengthen
 
 ### To-Do-List / after modification :
 
-* First Contentful Paint 1.7 s
-* Speed Index 1.7 s
-* Largest Contentful Paint 1.7 s
-* Time to Interactive 1.7 s
-* Total Blocking Time 0 ms
-* Cumulative Layout Shift 0.124
+| To-Do-List | Duration |
+| ------------- | ------------- | 
+| First Contentful Paint | 1.7 s |
+| Speed Index | 1.7 s |
+| Largest Contentful Paint | 1.7 s |
+| Time to Interactive | 1.7 s |
+| Total Blocking Time | 0 ms |
+| Cumulative Layout Shift | 0.124 |
 
 Following these results we see that our page loads and is fully interactive from 1.7s after its launch.
 
