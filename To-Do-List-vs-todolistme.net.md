@@ -4,7 +4,7 @@
 |  | To-Do-List | TodoListMe |
 | ------------- | ------------- | ------------- |
 | Performance  | 99%  | 44%  |
-| Accessibility  | 96%  | 70%  |
+| Accessibility  | 100%  | 70%  |
 | Best Practice  | 100%  | 64%  |
 | SEO  | 100%  | 58%  |
 
@@ -12,7 +12,7 @@
 | To-Do-List | Avant | Après |
 | ------------- | ------------- | ------------- |
 | Performance  | 99%  | 99% |
-| Accessibility  | 65%  | 96%  |
+| Accessibility  | 65%  | 100%  |
 | Best Practice  | 93%  | 100%  |
 | SEO  | 64%  | 100%  |
 
