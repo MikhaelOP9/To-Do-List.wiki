@@ -3,7 +3,7 @@
 ### To-Do-List vs TodoListMe
 |  | To-Do-List | TodoListMe |
 | ------------- | ------------- | ------------- |
-| Performance  | 99%  | 44%  |
+| Performance  | 100%  | 44%  |
 | Accessibility  | 100%  | 70%  |
 | Best Practice  | 100%  | 64%  |
 | SEO  | 100%  | 58%  |
@@ -11,7 +11,7 @@
 ### To-Do-List before and after modificiation
 | To-Do-List | Avant | Après |
 | ------------- | ------------- | ------------- |
-| Performance  | 99%  | 99% |
+| Performance  | 99%  | 100% |
 | Accessibility  | 65%  | 100%  |
 | Best Practice  | 93%  | 100%  |
 | SEO  | 64%  | 100%  |
