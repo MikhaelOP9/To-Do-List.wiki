@@ -17,3 +17,11 @@ You will find below the tree structure of the application's main files followed 
 ↳ 📄 ControllerSpec.js
 ↳ 📄 SpecRunner.html
 ```
+
+
+### index.html :
+HTML file structuring the display of the application and imports JS files.
+### js :
+Core folder containing all the JS files used for the proper functioning of the application.
+* **helper.js :**
+
