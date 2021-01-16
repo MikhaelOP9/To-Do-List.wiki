@@ -19,7 +19,7 @@
 
 
 ### LightHouse Tests Conclusion
-All the results indicate that our site is more efficient and better optimized than its competitor. However, we should not forget that the competing site has a lot of functionality that our project doesn't have. 
+All the results indicate that our site is more efficient and better optimized than its competitor. However, we should not forget that the competing site has a lot of functionalities that our project doesn't have. 
 
 ## Performance
 
@@ -37,9 +37,9 @@ Following these results the primary content of the page is visible after 2.5s, i
 
 However the max potential first input delay is at 11.0s which shows a rather slow result. The speed index has a result of 5.1s, which indicates that the user only sees the total content of the site after this relatively long time.
 
-It is the same for the time of the interactivity of the site which is 11s a really too long time.
+It is the same for the time of interactivity of the site which is 11s a really too long time.
 
-However, these results are mainly explained by the use of JQuery (which lengthens processing times) as well as the display of ads and additional functionalities. We can also see the application do not use browser caching, minified JavaScript, combined images using CSS sprites, and scaled images.
+However, these results are mainly explained by the use of JQuery (which lengthens processing times) as well as the display of ads and additional functionalities. We can also see the application doesn't use browser caching, mignified JavaScript, combined images using CSS sprites, and scaled images.
 
 ### To-Do-List / after modification :
 
@@ -52,7 +52,7 @@ However, these results are mainly explained by the use of JQuery (which lengthen
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.124 |
 
-Following these results we see that our page loads and is fully interactive from 1.7s after its launch.
+Following these results we see that our page loads and is fully interactive 1.7s after its launch.
 
 This is a very good result which is mainly explained because our code is fully optimized vanilla JavaScript.
 
@@ -61,7 +61,7 @@ In addition, the application uses the best practices of CSS HTML as well as Java
 
 ### Conclusion of performance
 
-To conclude we see that our site is more efficient because good practices are used. However, these results can also be explained because Today's Tasks use JQuery and has many additional features as well as advertising.
+To conclude we see that our site is more efficient because good practices are used. However, these results can also be explained because Today's Tasks uses JQuery and has many additional features as well as advertising.
 
 ## Accessibility
 
