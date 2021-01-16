@@ -3,7 +3,7 @@ This is the structure of the Jasmine tests found in the ControllerSpec.js file.
 34 specs, 0 failures
 
 ###     controller
-        * should show entries on start-up
+* should show entries on start-up
 ###         routing
             should show all entries without a route
             should show all entries without "all" route
