@@ -3,10 +3,10 @@ However we can add some features which could make the application more attractiv
 ### Printing option :
 
 The possibility of printing our to do list can be interesting because it would allow us to use our application beyond digital. In addition, this functionality is simple to add.
-###  multiple lists :
+###  Multiple lists :
 
 Being able to have several separate lists can be very interesting to separate these to-do-lists by people or by categories. This functionality will take a little time to develop but can be very interesting.
-### schedule a task over time :
+### Schedule a task over time :
 
 Being able to schedule these tasks over time allows many possibilities for the user, it would even be possible to implement a reminder system which would make it an asset for our application. However, this functionality will take a long time to be developped although very profitable.
 ### Rollback :
