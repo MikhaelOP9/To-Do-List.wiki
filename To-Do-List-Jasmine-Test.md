@@ -1,4 +1,4 @@
-This is the structure of the **Jasmine **tests found in the ControllerSpec.js file.
+This is the structure of the **Jasmine** tests found in the ControllerSpec.js file.
 
 34 specs, 0 failures
 
