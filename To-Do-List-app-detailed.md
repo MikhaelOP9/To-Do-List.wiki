@@ -42,3 +42,9 @@ Helper is a homemade framework, lighter thant a complete framework (like JQuery)
 
 * $parent (element, tagName) : this function return the parent of the element if he got it.
 
+### app.js :
+### store.js :
+### model.js :
+### template.js :
+### view.js :
+### controller.js :
