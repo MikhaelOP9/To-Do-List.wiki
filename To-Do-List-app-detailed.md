@@ -1,5 +1,5 @@
 You will find below the tree structure of the application's main files followed by their detailed description.
-
+```
 📄 index.html
 
 📁 js
@@ -16,3 +16,4 @@ You will find below the tree structure of the application's main files followed 
 📁 test
 ↳ 📄 ControllerSpec.js
 ↳ 📄 SpecRunner.html
+```
