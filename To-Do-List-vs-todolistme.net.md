@@ -108,7 +108,7 @@ Our site returns a very good accessibility score. We can still improve it by add
 * List items (li) are contained within ul or ol parent elements.
 * No element has a [tabindex] value greater than 0.
 
-Today's Tasks have some problem with his accessibility. Mainly the problem of duplicate id but also the <html> without lang attribute. We further see the foreground colors without sufficient contrast, no alt attributes on image elements dans frame without title. We see again the form elements without labels as in on our site.
+Today's Tasks has some accessibility problems. Mainly the problem of duplicate id but also the <html> without lang attribute. We further see the foreground colors without sufficient contrast, no alt attributes on image elements and frame without title. We see again the form elements without labels as on our site.
 
 ## Best practice
 
@@ -134,7 +134,7 @@ Today's Tasks have some problem with his accessibility. Mainly the problem of du
 * No browser errors logged to the console
 * Page has valid source maps
 
-Our good practices are widely applied. However, we see only one point can still be improved. Using HTTP/2 for all resources this does not come from the code but from the server configured.
+Our good practices are widely applied. However, we see that only one point can still be improved. Using HTTP/2 for all resources. This does not come from the code but from the configured server.
 
 ### TodoListMe / Today's Tasks :
 
@@ -167,7 +167,7 @@ Like our site, Today's Tasks has good practices overall. However, there are also
 
 Conclusion of best practices
 
-Overall on the point of good practices our two sites are almost at the same level. It would still be necessary to review the error we encounter in order to correct them.
+Overall on the point of good practices our two sites are almost at the same level. It would still be necessary to review the error we encountered in order to correct them.
 
 ## SEO
 
@@ -239,7 +239,7 @@ We have a fairly limited range of features which allow a simple and fluid use of
 * Possibility to schedule a task over time.
 * Rollback.
 
-Today's Tasks has many features, which can make it more complex to use a simple to do tasks application. However, this also allows more possibilities for the user.
+Today's Tasks has many features, which can make it more complex to use. However, this also allows more possibilities for the user.
 Conclusion of features
 
-Our application is simple and easy to use, however it would be possible to add some interesting features that offers Today's Tasks. The possible functions are simple to add for our application are defined and detailed in the wiki page Possible Features
+Our application is simple and easy to use, however it would be possible to add some interesting features that Today's Tasks offers. 
