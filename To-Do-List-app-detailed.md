@@ -166,4 +166,12 @@ note: use getCount method from model & render method from view.
 * Controller.prototype._updateFilterState (currentPage) : updates the filter nav's selected states.
 
 note: use render method from view.
+## node_modules :
+Contains the Jasmine test framework and his dependency to see it in navigator.
 
+## test :
+Contains the Jasmine tests.
+### ControllerSpec.js :
+This file contain the Jasmine tests for each method we use in the others files.
+### SpecRunner.html :
+This is the html result of Jasmine tests.
