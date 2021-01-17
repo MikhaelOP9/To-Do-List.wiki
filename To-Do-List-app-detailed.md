@@ -24,7 +24,7 @@ HTML file structuring the display of the application and imports JS files.
 ## js :
 Core folder containing all the JS files used for the proper functioning of the application.
 ### helper.js :
-Helper is a homemade framework, lighter thant a complete framework (like JQuery) because it only contains the useful functions for the application. It's important to know it for understund the others JS files.
+Helper is a homemade framework, lighter than a complete framework (like JQuery) because it only contains the useful functions for the application. It's important to know it to understand the others JS files.
 
 * qs (selector, scope) : contraction of querySelector. Return the first element matching in the DOM.
 
@@ -38,12 +38,12 @@ Helper is a homemade framework, lighter thant a complete framework (like JQuery)
 
     note: useCapture is optional.
 
-* $delegate (target, selector, type, handler) : it's an complex addEventListener. He use qsa & $on helper function. Add eventListener to an actual DOM element or a future DOM element.
+* $delegate (target, selector, type, handler) : it's an complex addEventListener. it uses qsa & $on helper function. Add eventListener to an actual DOM element or a future DOM element.
 
-* $parent (element, tagName) : this function return the parent of the element if he got it.
+* $parent (element, tagName) : this function returns the parent of the element if it got it.
 
 ### app.js :
-This file initialise the app, with his store, model, template, view & controller. He update the view at page load or in changed url with $on defined on helper.js.
+This file initialise the app, with his store, model, template, view & controller. It updates the view at page load or in changed url with $on defined on helper.js.
 
 ### store.js :
 Store as his name suggest create a local storage if no storage has been created before. It uses name and callback parameters for run it. This constructor only be used on model.js, it brings several methods that you can find below.
@@ -62,39 +62,39 @@ Store as his name suggest create a local storage if no storage has been created 
 * Store.prototype.drop (callback) : used for remove all the Store and create a fresh one.
 
 ### model.js :
-This file initialises the model, it recovers the store and manage the data. it uses storage to run it. This constructor only be used on controller.js, you will find below these methods.
+This file initialises the model, it recovers the store and manage the data. it uses storage to run it. This constructor is only used on controller.js, you will find these methods below.
 
 
 * Model.prototype-create (title, callback) : create a new todo model.
 
 note: use save method from store.js.
 
-* Model.prototype.read (query, callback) : finds and returns a model in storage. If no query is given it return all model in storage.
+* Model.prototype.read (query, callback) : finds and returns a model in storage. If no query is given it returns all model in storage.
 
 note: use find and findAllmethod from store.js.
 
-* Model.prototype.update (id, data, callback) : update a model in storage by this ID.
+* Model.prototype.update (id, data, callback) : updates a model in storage by this ID.
 
 note: use save method from store.
 
-* Model.prototype.remove (id, callback) : remove a model from storage by this ID.
+* Model.prototype.remove (id, callback) : removes a model from storage by this ID.
 
 note: use remove method from store.
 
-* Model.prototype.removeAll (callback) : this method remove all the model from storage.
+* Model.prototype.removeAll (callback) : this method removes all the model from storage.
 
 note: use drop method from store.
 
-* Model.prototype.getCount (callback) : use the actuel number of all todos (active, completed, total) in the storage in a callback parameter.
+* Model.prototype.getCount (callback) : use the actual number of all todos (active, completed, total) in the storage in a callback parameter.
 
 note: use findAll method from store.
 
 ### template.js :
 Template is the HTML code manager. it used some functions to catch escaped HTML. This constructor is only used on view.js, you will find below these methods.
 
-* Template.prototype.show (data) : create a <li> element and return it for placement in the app.
-* Template.prototype.itemCounter (activeTodos) : return a display counter of how many todos are left to complete.
-* Template.prototype.clearCompletedButton (completedTodos) : manage the clear completed button.
+* Template.prototype.show (data) : creates a <li> element and return it for placement in the app.
+* Template.prototype.itemCounter (activeTodos) : returns a display counter of how many todos are left to complete.
+* Template.prototype.clearCompletedButton (completedTodos) : manages the clear completed button.
 
 ### view.js :
 This file will take care of the display. It will recover template as well as the various elements of the DOM with the qs and qsa from helper.js. It is only used on controller.js with model.js. It has two principal methods View.prototype.render and View.prototype.vind wich uses the other methods present in this file and template.js methods, details are below.
@@ -114,23 +114,23 @@ Controller performs the link between the database with model.js and the display 
 
 * Controller.prototype.setView (locationHash) : loads and initialises the view.
 
-* Controller.prototype.showAll () : load and display all items in todo list.
+* Controller.prototype.showAll () : loads and display all items in todo list.
 
 note: use read method from model & render method from view.
 
-* Controller.prototype.showActive () : load and display only active items in todo list.
+* Controller.prototype.showActive () : loads and display only active items in todo list.
 
 note: use read method from model & render method from view.
 
-* Controller.prototype.showCompleted () : load and display only completed items in todo list.
+* Controller.prototype.showCompleted () : loads and display only completed items in todo list.
 
 note: use read method from model & render method from view.
 
-* Controller.prototype.addItem (title) : create a new todo model and clear the input of new todo after.
+* Controller.prototype.addItem (title) : creates a new todo model and clear the input of new todo after.
 
 note: use create method from model & render method from view.
 
-* Controller.prototype.editItem (id) : take a model from data by is ID and start editing is title.
+* Controller.prototype.editItem (id) : takes a model from data by is ID and start editing is title.
 
 note: use read method from model & render method from view.
 
@@ -167,11 +167,11 @@ note: use getCount method from model & render method from view.
 
 note: use render method from view.
 ## node_modules :
-Contains the Jasmine test framework and his dependency to see it in navigator.
+Contains the Jasmine test framework and it's dependency to see it in the navigator.
 
 ## test :
 Contains the Jasmine tests.
 ### ControllerSpec.js :
-This file contain the Jasmine tests for each method we use in the others files.
+This file contains the Jasmine tests for each method we use in the others files.
 ### SpecRunner.html :
 This is the html result of Jasmine tests.
