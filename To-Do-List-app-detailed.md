@@ -167,7 +167,7 @@ note: use getCount method from model & render method from view.
 
 note: use render method from view.
 ## node_modules :
-Contains the Jasmine test framework and it's dependency to see it in the navigator.
+Contains the Jasmine test framework and it's dependencies.
 
 ## test :
 Contains the Jasmine tests.
