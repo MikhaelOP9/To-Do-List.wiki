@@ -9,6 +9,3 @@ Being able to have several separate lists can be very interesting to separate th
 ### Schedule a task over time :
 
 Being able to schedule these tasks over time allows many possibilities for the user, it would even be possible to implement a reminder system which would make it an asset for our application. However, this functionality will take a long time to be developped although very profitable.
-### Rollback :
-
-Why didn't you think about it from the start? A simple button for rollback after changing the wrong to do or making a wrong manipulation can really help our users and improve their experience with our application. This will not necessarily require a lot of time to develop but it would be necessary to define a maximum possible rollback so as not to make the application too heavy.
