@@ -43,7 +43,7 @@ Helper is a homemade framework, lighter than a complete framework (like JQuery) 
 * $parent (element, tagName) : this function returns the parent of the element if it got it.
 
 ### app.js :
-This file initialise the app, with his store, model, template, view & controller. It updates the view at page load or in changed url with $on defined on helper.js.
+This file initialise the app, with it's store, model, template, view & controller. It updates the view at page load or in changed url with $on defined on helper.js.
 
 ### store.js :
 Store as his name suggest create a local storage if no storage has been created before. It uses name and callback parameters for run it. This constructor only be used on model.js, it brings several methods that you can find below.
