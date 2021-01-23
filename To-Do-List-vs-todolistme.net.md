@@ -1,4 +1,4 @@
-## comparaison des scores Google Chrome - LightHouse
+## Comparaison des scores Google Chrome - LightHouse
 
 ### To-Do-List vs TodoListMe
 |  | To-Do-List | TodoListMe |
@@ -40,9 +40,9 @@ L'indice de vitesse a un résultat de 5,1 s, ce qui indique que l'utilisateur ne
 
 Il en est de même pour le temps d'interactivité du site qui est de 11s, ce qui est vraiment trop long.
 
-Cependant, ces résultats s'expliquent principalement par l'utilisation de JQuery (qui allonge les temps de traitement) ainsi que par l'affichage d'annonces et de fonctionnalités supplémentaires. Nous pouvons également voir que l'application n'utilise pas la mise en cache du navigateur, le JavaScript mignifié, les images combinées à l'aide de sprites CSS et les images mises à l'échelle.
+Cependant, ces résultats s'expliquent principalement par l'utilisation de JQuery (qui allonge les temps de traitement) ainsi que par l'affichage d'annonces et de fonctionnalités supplémentaires. Nous pouvons également voir que l'application n'utilise pas la mise en cache du navigateur, le JavaScript minifié, les images combinées à l'aide de sprites CSS et les images mises à l'échelle.
 
-### To-Do-List / after modification :
+### To-Do-List / après modification :
 
 | To-Do-List | Duration |
 | ------------- | ------------- | 
@@ -53,18 +53,18 @@ Cependant, ces résultats s'expliquent principalement par l'utilisation de JQuer
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.124 |
 
-Following these results we see that our page loads and is fully interactive 1.7s after its launch.
+Suite à ces résultats, nous voyons que notre page se charge et est entièrement interactive 1.7s après son lancement.
 
-This is a very good result which is mainly explained because our code is fully optimized vanilla JavaScript.
+C'est un très bon résultat qui s'explique principalement parce que notre code est entièrement optimisé en JavaScript vanilla.
 
-In addition, the application uses the best practices of CSS HTML as well as JavaScript, such as the use of browser caches, minified JavaScript, minimized request size, or the optimization of the order of styles and scripts.
+De plus, l'application utilise les meilleures pratiques de CSS HTML ainsi que de JavaScript, telles que l'utilisation de caches de navigateur, JavaScript minifié, taille de requête minimisée ou l'optimisation de l'ordre des styles et des scripts.
 
 
-### Conclusion of performance
+### Conclusion sur les performances
 
-To conclude we see that our site is more efficient because good practices are used. However, these results can also be explained because Today's Tasks uses JQuery and has many additional features as well as advertising.
+Pour conclure, nous voyons que notre site est plus efficace car de bonnes pratiques sont utilisées. Cependant, ces résultats peuvent également s'expliquer car Today's Tasks utilise JQuery et dispose de nombreuses fonctionnalités supplémentaires ainsi que de la publicité.
 
-## Accessibility
+## Accessibilité
 
 ### To-Do-List / after modification :
 
