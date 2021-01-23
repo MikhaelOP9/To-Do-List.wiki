@@ -1,4 +1,4 @@
-You will find below the tree structure of the application's main files followed by their detailed description.
+Vous trouverez ci-dessous l'arborescence des principaux fichiers de l'application suivie de leur description détaillée.
 ```
 📄 index.html
 
@@ -20,46 +20,20 @@ You will find below the tree structure of the application's main files followed 
 
 
 ## index.html :
-HTML file structuring the display of the application and imports JS files.
+Fichier HTML structurant l'affichage de l'application et importe les fichiers JS.
 ## js :
-Core folder containing all the JS files used for the proper functioning of the application.
+Dossier Core contenant tous les fichiers JS utilisés pour le bon fonctionnement de l'application.
 ### helper.js :
-Helper is a homemade framework, lighter than a complete framework (like JQuery) because it only contains the useful functions for the application. It's important to know it to understand the others JS files.
-
-* qs (selector, scope) : contraction of querySelector. Return the first element matching in the DOM.
-
-    note: if scope is not defined document is used.
-
-* qsa (selector, scope) : contraction of querySelectorAll. Return a list of elements matching in the DOM.
-
-    note: if scope is not defined document is used.
-
-* $on (target, type, callback, useCapture) : it's an addEventListener function. Add a eventListener to the target.
-
-    note: useCapture is optional.
-
-* $delegate (target, selector, type, handler) : it's an complex addEventListener. it uses qsa & $on helper function. Add eventListener to an actual DOM element or a future DOM element.
-
-* $parent (element, tagName) : this function returns the parent of the element if it got it.
+Helper est un framework maison, plus léger qu'un framework complet (comme JQuery) car il ne contient que les fonctions utiles pour l'application. Il est important de le connaître pour comprendre les autres fichiers JS.
 
 ### app.js :
-This file initialise the app, with it's store, model, template, view & controller. It updates the view at page load or in changed url with $on defined on helper.js.
+Ce fichier initialise l'application, avec son store, model, template, view & controller. 
+Il met à jour la vue au chargement de la page ou dans l'URL modifiée avec $on défini sur helper.js.
 
 ### store.js :
-Store as his name suggest create a local storage if no storage has been created before. It uses name and callback parameters for run it. This constructor only be used on model.js, it brings several methods that you can find below.
-
-
-* Store.prototype.find (query, callback) : used to finds items.
-
-* Store.prototype.findAll (callback) : for recover all data from the store.
-
-* Store.prototype.save (updateData, callback, id) : can be used for save or udpate data in the storage.
-
-* note: id is used for update existing item.
-
-* Store.prototype.remove (id, callback) : remove an item from the Store by this ID.
-
-* Store.prototype.drop (callback) : used for remove all the Store and create a fresh one.
+Store comme son nom le suggère crée un stockage local si aucun stockage n'a été créé auparavant. 
+Il utilise des paramètres de nom et de rappel pour s'exécuter. 
+Ce constructeur n'est utilisé que sur model.js, il apporte plusieurs méthodes.
 
 ### model.js :
 This file initialises the model, it recovers the store and manage the data. it uses storage to run it. This constructor is only used on controller.js, you will find these methods below.
