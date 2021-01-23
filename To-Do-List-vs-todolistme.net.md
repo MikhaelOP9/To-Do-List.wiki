@@ -210,22 +210,21 @@ Dans son intégralité, notre application respecte presque toutes les bonnes pra
 * Document has a valid hreflang.
 * Document avoids plugins.
 
-Today's Tasks has some SEO problems. First the meta tag viewport is not filled in, then it encounters the same police problem as our site. Finally, the size of their tap targets and the alternative text missing from their images makes the site more difficult for robots to reference.
-Conclusion of SEO
+Today's Tasks a quelques problèmes de référencement. Tout d'abord, la fenêtre d'affichage des balises meta n'est pas remplie, puis elle rencontre le même problème de police que notre site. Enfin, la taille des cibles tactiles et le texte alternatif absent des images rendent le site plus difficile à référencer pour les robots.
+Conclusion du référencement
+Comme on peut le voir une fois de plus, notre site est plus complet en termes de référencement et nous n'avons qu'un léger problème à résoudre contrairement à notre concurrent.
 
-As we can see once again, our site is more complete in terms of SEO and we have only a slight problem to resolve unlike our competitor.
 
+## Fonctionnalités
 
-## Features
-
-### To-Do-List / after modification :
+### To-Do-List / après modification :
 
 * Add tasks.
 * Remove tasks.
 * Sort by active / completed tasks.
 * Clear completed tasks.
 
-We have a fairly limited range of features which allow a simple and fluid use of our application.
+Nous avons une gamme assez limitée de fonctionnalités qui permettent une utilisation simple et fluide de notre application.
 
 ### TodoListMe / Today's Tasks :
 
@@ -241,7 +240,8 @@ We have a fairly limited range of features which allow a simple and fluid use of
 * Possibility to schedule a task over time.
 * Rollback.
 
-Today's Tasks has many features, which can make it more complex to use. However, this also allows more possibilities for the user.
-Conclusion of features
+Today's Tasks a de nombreuses fonctionnalités, ce qui peut rendre son utilisation plus complexe. 
+Cependant, cela permet également plus de possibilités pour l'utilisateur.
+Conclusion des fonctionnalités
 
-Our application is simple and easy to use, however it would be possible to add some interesting features that Today's Tasks offers. 
+Notre application est simple et facile à utiliser, cependant il serait possible d'ajouter quelques fonctionnalités intéressantes qu'offre Today's Tasks.
