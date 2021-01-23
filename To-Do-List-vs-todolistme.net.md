@@ -8,7 +8,7 @@
 | Best Practice  | 100%  | 64%  |
 | SEO  | 100%  | 58%  |
 
-### To-Do-List before and after modificiation
+### To-Do-List avant et après modificiation
 | To-Do-List | Avant | Après |
 | ------------- | ------------- | ------------- |
 | Performance  | 99%  | 99% |
