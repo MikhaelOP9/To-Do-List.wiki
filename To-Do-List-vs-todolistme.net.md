@@ -242,6 +242,6 @@ Nous avons une gamme assez limitée de fonctionnalités qui permettent une utili
 
 Today's Tasks a de nombreuses fonctionnalités, ce qui peut rendre son utilisation plus complexe. 
 Cependant, cela permet également plus de possibilités pour l'utilisateur.
-Conclusion des fonctionnalités
+**Conclusion des fonctionnalités**
 
 Notre application est simple et facile à utiliser, cependant il serait possible d'ajouter quelques fonctionnalités intéressantes qu'offre Today's Tasks.
