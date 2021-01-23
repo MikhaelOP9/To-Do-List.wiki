@@ -1,1 +1,1 @@
-Welcome to the To-Do-List wiki, here you will find all the additional information about the project.
+Bienvenue sur le wiki To-Do-List, vous trouverez ici toutes les informations complémentaires sur le projet.
