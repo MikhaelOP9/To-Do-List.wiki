@@ -109,12 +109,12 @@ Notre site renvoie un très bon score d'accessibilité. Nous pouvons encore l'am
 * List items (li) are contained within ul or ol parent elements.
 * No element has a [tabindex] value greater than 0.
 
-Today's Tasks has some accessibility problems. Mainly the problem of duplicate id but also the <html> without lang attribute. We further see the foreground colors without sufficient contrast, no alt attributes on image elements and frame without title. We see again the form elements without labels as on our site.
+Today's Tasks a quelques problèmes d'accessibilité. Principalement le problème de duplicate id mais aussi le <html> sans attribut lang. Nous voyons en outre un problème de contraste insuffisant pour les couleurs de premier plan sans. Il manque l'attribut alt sur les éléments d'image et frame sans titre. 
 
 ## Best practice
 
 
-### To-Do-List / after modification :
+### To-Do-List / après modification :
 
 **✅ points validé :**
 
@@ -135,7 +135,7 @@ Today's Tasks has some accessibility problems. Mainly the problem of duplicate i
 * No browser errors logged to the console
 * Page has valid source maps
 
-Our good practices are widely applied. However, we see that only one point can still be improved. Using HTTP/2 for all resources. This does not come from the code but from the configured server.
+Nos bonnes pratiques sont largement appliquées. Cependant, nous voyons qu'un point peut encore être amélioré. L'utilisation de HTTP / 2 pour toutes les ressources. Cela ne vient pas du code mais du serveur configuré.
 
 ### TodoListMe / Today's Tasks :
 
@@ -160,19 +160,20 @@ Our good practices are widely applied. However, we see that only one point can s
 * Allows users to paste into password fields.
 * Displays images with correct aspect ratio.
 
-Like our site, Today's Tasks has good practices overall. However, there are also some problems:
+Tout comme notre site, Today's Tasks a globalement de bonnes pratiques. Cependant, il y a aussi quelques problèmes:
 
 * Using HTTPS/HTTP/2 for all resources this does not come from the code but from the server configured.
 * The front-end JavaScript libraries vulnerabilities it's because JQuery is not up to date.
 * They have a lot of console errors due for the most part to external API's.
 
-Conclusion of best practices
+Conclusion des bonnes pratiques
 
-Overall on the point of good practices our two sites are almost at the same level. It would still be necessary to review the error we encountered in order to correct them.
+Globalement sur le point des bonnes pratiques nos deux sites sont quasiment au même niveau. 
+Il serait nécessaire de revoir l'erreur que nous avons rencontré afin de la corriger.
 
 ## SEO
 
-### To-Do-List / after modification :
+### To-Do-List / après modification :
 
 **✅ points validé :**
 
@@ -188,7 +189,7 @@ Overall on the point of good practices our two sites are almost at the same leve
 * Document avoids plugins
 * Tap targets are sized appropriately 
 
-In its entirety our application respects almost all good SEO practices. The only 2 problems are the not valid robots.txt files and the font size which is considered unreadable on mobile versions mainly.
+Dans son intégralité, notre application respecte presque toutes les bonnes pratiques SEO. Les 2 seuls problèmes sont les fichiers robots.txt non valides et la taille de la police qui est considérée comme illisible sur les versions mobiles.
 
 ### TodoListMe / Today's Tasks :
 
