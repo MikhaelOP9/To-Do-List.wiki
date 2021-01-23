@@ -1,4 +1,4 @@
-## Google Chrome - LightHouse score Comparison
+## comparaison des scores Google Chrome - LightHouse
 
 ### To-Do-List vs TodoListMe
 |  | To-Do-List | TodoListMe |
@@ -18,8 +18,8 @@
 
 
 
-### LightHouse Tests Conclusion
-All the results indicate that our site is more efficient and better optimized than its competitor. However, we should not forget that the competing site has a lot of functionalities that our project doesn't have. 
+### Conclusion des tests LightHouse
+Tous les résultats indiquent que notre site est plus efficace et mieux optimisé que son concurrent. Cependant, il ne faut pas oublier que le site concurrent a beaucoup de fonctionnalités que notre projet n'a pas.
 
 ## Performance
 
@@ -33,13 +33,14 @@ All the results indicate that our site is more efficient and better optimized th
 | Total Blocking Time | 620 ms |
 | Cumulative Layout Shift | 0.086 |
 
-Following these results the primary content of the page is visible after 2.5s, it's a good score.
+Suite à ces résultats le contenu principal de la page est visible après 2,5s, c'est un bon score.
 
-However the max potential first input delay is at 11.0s which shows a rather slow result. The speed index has a result of 5.1s, which indicates that the user only sees the total content of the site after this relatively long time.
+Cependant, le délai potentiel maximal de la première entrée est à 11,0 s, ce qui montre un résultat plutôt lent. 
+L'indice de vitesse a un résultat de 5,1 s, ce qui indique que l'utilisateur ne voit le contenu total du site qu'après un temps relativement long.
 
-It is the same for the time of interactivity of the site which is 11s a really too long time.
+Il en est de même pour le temps d'interactivité du site qui est de 11s, ce qui est vraiment trop long.
 
-However, these results are mainly explained by the use of JQuery (which lengthens processing times) as well as the display of ads and additional functionalities. We can also see the application doesn't use browser caching, mignified JavaScript, combined images using CSS sprites, and scaled images.
+Cependant, ces résultats s'expliquent principalement par l'utilisation de JQuery (qui allonge les temps de traitement) ainsi que par l'affichage d'annonces et de fonctionnalités supplémentaires. Nous pouvons également voir que l'application n'utilise pas la mise en cache du navigateur, le JavaScript mignifié, les images combinées à l'aide de sprites CSS et les images mises à l'échelle.
 
 ### To-Do-List / after modification :
 
