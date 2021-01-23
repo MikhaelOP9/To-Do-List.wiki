@@ -8,4 +8,4 @@ La possibilité d'imprimer notre to do list peut être intéressante car elle no
 Pouvoir avoir plusieurs listes distinctes peut être très intéressant. Cela permettrait de séparer ces listes de tâches par personnes ou par catégories. Cette fonctionnalité prendrait un peu de temps à être développée mais peut être très intéressante.
 
 ### Planification d'une tâche :
-Pouvoir planifier ses tâches dans le temps permettrait à l'utilisateur de mettre en place un système de rappel qui créerait pour notre application un atout supplémentaire. Cependant, bien que trés utile, cette fonctionnalité prendrait du temps à être développée.
+Pouvoir planifier ses tâches dans le temps permettrait à l'utilisateur de mettre en place un système de rappel qui créerait pour notre application un atout supplémentaire. Cependant, bien que très utile, cette fonctionnalité prendrait du temps à être développée.
