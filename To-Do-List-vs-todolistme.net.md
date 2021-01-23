@@ -66,13 +66,13 @@ Pour conclure, nous voyons que notre site est plus efficace car de bonnes pratiq
 
 ## Accessibilité
 
-### To-Do-List / after modification :
+### To-Do-List / après modification :
 
-**🚨 points not validated :**
+**🚨 points non validé :**
 
 * Background and foreground colors do not have a sufficient contrast ratio.
 
-**✅ validated points :**
+**✅ points validé :**
 
 * The page contains a heading, skip link, or landmark region
 * Document has a <title> element
@@ -86,12 +86,12 @@ Pour conclure, nous voyons que notre site est plus efficace car de bonnes pratiq
 * List items (li) are contained within ul or ol parent elements
 * [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
 
-Our site returns a very good accessibility score. We can still improve it by adding labels to our inputs.
+Notre site renvoie un très bon score d'accessibilité. Nous pouvons encore l'améliorer en ajoutant des étiquettes à nos entrées.
 
 
 ### TodoListMe / Today's Tasks :
 
-**🚨 points not validated :**
+**🚨 points non validé :**
 
 * Background and foreground colors do not have a sufficient contrast ratio.
 * [id] attributes on the page are not unique.
@@ -100,7 +100,7 @@ Our site returns a very good accessibility score. We can still improve it by add
 * Form elements do not have associated labels.
 * <html> element does not have a [lang] attribute.
 
-**✅ validated points :**
+**✅ points validé :**
 
 * The page contains a heading, skip link, or landmark region.
 * Document has a <title> element.
@@ -116,7 +116,7 @@ Today's Tasks has some accessibility problems. Mainly the problem of duplicate i
 
 ### To-Do-List / after modification :
 
-**✅ validated points :**
+**✅ points validé :**
 
 * Uses HTTPS
 * Links to cross-origin destinations are safe
@@ -139,14 +139,14 @@ Our good practices are widely applied. However, we see that only one point can s
 
 ### TodoListMe / Today's Tasks :
 
-**🚨 points not validated :**
+**🚨 points non validé :**
 
 * Does not use HTTPS.
 * Does not use HTTP/2 for all of its resources.
 * Includes front-end JavaScript libraries with known security vulnerabilities
 * Browser errors were logged to the console.
 
-**✅ validated points :**
+**✅ points validé :**
 
 * Avoids Application Cache.
 * Uses passive listeners to improve scrolling performance.
@@ -174,7 +174,7 @@ Overall on the point of good practices our two sites are almost at the same leve
 
 ### To-Do-List / after modification :
 
-**✅ validated points :**
+**✅ points validé :**
 
 * Has a <meta name="viewport"> tag with width or initial-scale
 * Document has a <title> element
@@ -192,14 +192,14 @@ In its entirety our application respects almost all good SEO practices. The only
 
 ### TodoListMe / Today's Tasks :
 
-**🚨 points not validated :**
+**🚨 points non validé :**
 
 * Does not have a <meta name="viewport"> tag with width or initial-scale.
 * Document doesn't use legible font sizes.
 * Tap targets are not sized appropriately.
 * Image elements do not have [alt] attributes.
 
-**✅ validated points :**
+**✅ points validé :**
 
 * Document has a <title> element.
 * Document has a meta description.
