@@ -55,6 +55,6 @@ Contient le framework de test Jasmine et ses dépendances.
 ## test :
 Contient les tests Jasmine.
 ### ControllerSpec.js :
-Ce fichier contient les tests Jasmine pour chaque méthode que nous utilisons dans les autres fichiers.
+Ce fichier contient les tests Jasmine pour chaque méthode que nous utilisons.
 ### SpecRunner.html :
 C'est le résultat html des tests Jasmine.
