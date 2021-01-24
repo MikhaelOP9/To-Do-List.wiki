@@ -109,7 +109,7 @@ Notre site renvoie un très bon score d'accessibilité. Nous pouvons encore l'am
 * List items (li) are contained within ul or ol parent elements.
 * No element has a [tabindex] value greater than 0.
 
-Today's Tasks a quelques problèmes d'accessibilité. Principalement le problème de duplicate id mais aussi le <html> sans attribut lang. Nous voyons en outre un problème de contraste insuffisant pour les couleurs de premier plan sans. Il manque l'attribut alt sur les éléments d'image et frame sans titre. 
+Today's Tasks a quelques problèmes d'accessibilité. Principalement le problème de duplicate id mais aussi le <html> manquement d'attribut lang. Nous voyons en outre un problème de contraste insuffisant pour les couleurs de premier plan. Il manque l'attribut alt sur les éléments d'image et frame sans titre. 
 
 ## Best practice
 
@@ -135,7 +135,7 @@ Today's Tasks a quelques problèmes d'accessibilité. Principalement le problèm
 * No browser errors logged to the console
 * Page has valid source maps
 
-Nos bonnes pratiques sont largement appliquées. Cependant, nous voyons qu'un point peut encore être amélioré. L'utilisation de HTTP / 2 pour toutes les ressources. Cela ne vient pas du code mais du serveur configuré.
+Nos bonnes pratiques sont largement appliquées. Cependant, nous voyons qu'un point peut encore être amélioré. L'utilisation de HTTP/2 pour toutes les ressources. Cela ne vient pas du code mais du serveur configuré.
 
 ### TodoListMe / Today's Tasks :
 
@@ -169,7 +169,7 @@ Tout comme notre site, Today's Tasks a globalement de bonnes pratiques. Cependan
 Conclusion des bonnes pratiques
 
 Globalement sur le point des bonnes pratiques nos deux sites sont quasiment au même niveau. 
-Il serait nécessaire de revoir l'erreur que nous avons rencontré afin de la corriger.
+Il serait nécessaire de revoir les erreurs que nous avons rencontré afin de les corriger.
 
 ## SEO
 
@@ -211,7 +211,7 @@ Dans son intégralité, notre application respecte presque toutes les bonnes pra
 * Document avoids plugins.
 
 Today's Tasks a quelques problèmes de référencement. Tout d'abord, la fenêtre d'affichage des balises meta n'est pas remplie, puis elle rencontre le même problème de police que notre site. Enfin, la taille des cibles tactiles et le texte alternatif absent des images rendent le site plus difficile à référencer pour les robots.
-Conclusion du référencement
+**Conclusion du référencement**
 Comme on peut le voir une fois de plus, notre site est plus complet en termes de référencement et nous n'avons qu'un léger problème à résoudre contrairement à notre concurrent.
 
 
