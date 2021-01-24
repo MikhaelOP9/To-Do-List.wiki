@@ -1,4 +1,4 @@
-Voici la structure des tests **Jasmine** trouvés dans [ControllerSpec.js](https://github.com/MikhaelOP9/To-Do-List/blob/main/test/ControllerSpec.js) file.
+Voici la structure des tests **Jasmine** dans [ControllerSpec.js](https://github.com/MikhaelOP9/To-Do-List/blob/main/test/ControllerSpec.js) file.
 
 34 specs, 0 failures
 
