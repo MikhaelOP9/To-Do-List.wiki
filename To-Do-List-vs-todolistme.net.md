@@ -33,9 +33,9 @@ Tous les résultats indiquent que notre site est plus efficace et mieux optimis�
 | Total Blocking Time | 620 ms |
 | Cumulative Layout Shift | 0.086 |
 
-Suite à ces résultats le contenu principal de la page est visible après 2,5s, c'est un bon score.
+Suite à ces résultats, on peut se rendre compte que le contenu principal de la page est visible après 2,5s, c'est un bon score.
 
-Cependant, le délai potentiel maximal de la première entrée est à 11,0 s, ce qui montre un résultat plutôt lent. 
+Cependant, le délai potentiel maximal de la première entrée est à 11s, ce qui montre un résultat plutôt lent. 
 L'indice de vitesse a un résultat de 5,1 s, ce qui indique que l'utilisateur ne voit le contenu total du site qu'après un temps relativement long.
 
 Il en est de même pour le temps d'interactivité du site qui est de 11s, ce qui est vraiment trop long.
@@ -57,7 +57,7 @@ Suite à ces résultats, nous voyons que notre page se charge et est entièremen
 
 C'est un très bon résultat qui s'explique principalement parce que notre code est entièrement optimisé en JavaScript vanilla.
 
-De plus, l'application utilise les meilleures pratiques de CSS HTML ainsi que de JavaScript, telles que l'utilisation de caches de navigateur, JavaScript minifié, taille de requête minimisée ou l'optimisation de l'ordre des styles et des scripts.
+De plus, l'application utilise les meilleures pratiques de CSS HTML ainsi que de JavaScript, telles que l'utilisation de caches de navigateur, le JavaScript minifié,la taille de requête minimisée ou l'optimisation de l'ordre des styles et des scripts.
 
 
 ### Conclusion sur les performances
